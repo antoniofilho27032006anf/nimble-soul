@@ -1,0 +1,12 @@
+# Godot
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+*.import
+*.tmp
+*.log
+
+# Diretórios de build/exportação
+/android/
+/bin/
